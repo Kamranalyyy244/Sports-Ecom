@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Page</title>
+    <!-- Links Starts -->
+    <link rel="stylesheet" href="style comparison.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- icons link -->
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <!-- icons link --> 
+     <!-- Google fonts Link -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+ 
+     <!-- Google fonts Link -->
+     <!-- Link End -->
+</head>
+<body>
+     <!-- Navbar Start -->
+     <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container-fluid ">
+           <div class="imglogo"><img src="logo.png" alt="" width="150px"></span></div>
+           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+             <span><img src="" alt="" width="30px"></span>
+           </button>
+           <div class="collapse navbar-collapse" id="navbarSupportedContent">
+             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+               <li class="nav-item">
+                 <a class="nav-link " aria-current="page" href="home.html">Home</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link" href="#product-cards">Product</a>
+               </li>
+               <li class="nav-item dropdown">
+                 <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                   Category
+                 </a>
+                   <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                     <li><a class="dropdown-item" href="cricket/cricket.html">Cricket</a></li>
+                     <li><a class="dropdown-item" href="#">Tennis</a></li>
+                     <li><a class="dropdown-item" href="#">Basket Ball</a></li>
+                     <li><a class="dropdown-item" href="#">FootBall</a></li>
+                     <li><a class="dropdown-item" href="#">Snooker</a></li>
+                     <li><a class="dropdown-item" href="#">Cycling</a></li>
+                   </ul>
+                   </li>
+                   
+                   <li class="nav-item">
+                     <a class="nav-link" href="compare.html">Compare</a>
+                   </li>
+                   <li class="nav-item">
+                     <a class="nav-link" href="about.html">About</a>
+                   </li>
+                   <li class="nav-item">
+                     <a class="nav-link" href="contact.html">Contact</a>
+                   </li>
+                   <li class="nav-item">
+                    <a class="nav-link" href="login.html"><ion-icon name="person"></ion-icon> Login/Signup</a>
+                  </li>
+               </ul>
+               <form class="d-flex" id="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="shadow__btn" type="submit">Search</button>
+              </form>
+            </div>
+          </div>
+          
+        </nav>
+   <!-- Navbar End -->
+   <!-- content start -->
+
+   <div class="banner">
+    <img src="banner comparison.jpg">
+
+  </div>
+
+    
+     
+<br>
+<br>
+<br>
+    <div class="container mt-5">
+        <h1 class="Content1">Compare By Sports</h1>
+        <h1 class="Content2">Compare By Products</h1>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12" style="margin-top: 100px;">
+                <form>
+                    <label>Select First Product</label>
+                    <select class="form-control" id="dropdown1">
+                        <option value="">Select Product</option>
+                        <option value="1">Giant Bliss 27.5 | Mountain Bike Blue Variant</option>
+                        <option value="2">Giant Bliss 27.5 | Cycling Accessories</option>
+                        <option value="3">Deko All Cycling | Accessories 2.1</option>
+                        <option value="4">Giant Hoot Cycling Helmets All Variants</option>
+                        <option value="5">Giant ATX 27.5 | Black Variant</option>
+                        <option value="6">Giant ATX 27.5 | Blue Variant</option>
+                        <option value="7">Giant ATX 27.5 | Desert SAGE</option>
+                        <option value="8">Giant ATX | Racing Red</option>
+                        <option value="9">Giant Escape 3 | Moss Green</option>
+                        <option value="10">Giant Escape 3 | Charcoal Road Bike</option>
+                        <option value="11">Giant 2 | Carbon Road Bike</option>
+                        <option value="12">Giant Escape 2 Disc | Road Bike</option>
+                        <option value="13">Giant Holler Helmet | Yellow Variant</option>
+                        <option value="14">Giant Holler Helmet | Variant</option>
+                        <option value="15">Giant Mips Asia Helmet | Matte Black</option>
+                        <option value="16">Giant Cycling Helmet | Matte Steel</option>
+                        <option value="17">Giant Cycling Helmet | Matte White</option>
+                        <option value="18">Gross Cycling Helmet | Matte Phantom Green</option>
+                        <option value="19">Giant Path Helmet | Matte Panther Black</option>
+                        <option value="20">Giant Asian Helmet | Matte Asian Blue</option>
+                        <option value="21">Giant Exact 6 | Bike Computer</option>
+                        <option value="22">Giant Exact 9W | Cycling Computer</option>
+                        <option value="23">Giant Neos Ant | Cycling Computer</option>
+                        <option value="24">Giant Neos GPS | Cycling Computer</option>
+                        <option value="25">Deko Men Cycling Jersey | Black , Grey</option>
+                        <option value="26">Deko Men Cycling Jersey | Red , Black</option>
+                        <option value="27">Deko Men Cycling Shorts | Black , Red</option>
+                        <option value="28">Deko Men Cycling Shorts | Blakc , White</option>
+                        <option value="29">Deko Men Cycling Jersey | Black , Blue</option>
+                        <option value="30">Deko Men Cycling Jersey | Pink</option>
+                        <option value="31">Deko Leg Warmets - Dotted Black</option>
+                        <option value="32">Deko Leg Warmers - Green</option>
+                        <option value="33">Addidas Stark | Badminton Racket</option>
+                        <option value="34">Yonex Bg | Bidminton Bag</option>
+                        <option value="35">Kumpoo Red | 76 Shuttlecocks</option>
+                        <option value="36">Victor Bidminton String | Bg54</option>
+                        <option value="37">Adidas E Stark | Badminton Racket</option>
+                        <option value="38">Adidas E lite | Badminton Racket</option>
+                        <option value="39">Pro Kennex Power Pro | Badminton Racket</option>
+                        <option value="40">Pro Kennex Carbon Deluxe | Badminton Racket</option>
+                        <option value="41">Kumpoo Challenger 88 | Badminton Racket</option>
+                        <option value="42">Kumpoo E58LS | Badminton Racket</option>
+                        <option value="43">Victor Aura Speed 3000 | Badminton Racket</option>
+                        <option value="44">Victor Aura Speed 130CL | Badminton Racket</option>
+                        <option value="45">Ashway 450 Tournament | Shuttlecocks</option>
+                        <option value="46">Ashway International Feather | Shuttlecocks</option>
+                        <option value="47">Finex 2 Star Feather | Shuttlecocks</option>
+                        <option value="48">Finex 4 Star Feather | Shuttlecocks</option>
+                        <option value="49">Ghafoor Yellow Feather | Shuttlecocks</option>
+                        <option value="50">Wecan Gold Feather | Shuttlecocks</option>
+                        <option value="51">Kumpoo Red Feather | Shuttlecocks</option>
+                        <option value="52">RS DTL 81 Feather | Shuttlecocks</option>
+                        <option value="53">Victor Badminton String | VBS 68p</option>
+                        <option value="54">Victor Badminton String | VBS 69p</option>
+                        <option value="55">Yonex Bg 65 | Racket String</option>
+                        <option value="56">Yonex Bg 95 | Racket String</option>
+                        <option value="57">Yonex Bg 65 | Black Racket String</option>
+                        <option value="58">Yonex Bg 68 | Titanium Racket String</option>
+                        <option value="59">Yonex Bg AS | Sea Blue Racket String</option>
+                        <option value="60">Yonex Bg 66 | Badminton Racket String</option>
+                        <option value="61">Victor BR6213 | CS5 Racket Bags</option>
+                        <option value="62">Victor BR6212 | M6 Racket Bags</option>
+                        <option value="63">Victor BR67209 | OC6 Racket Bags</option>
+                        <option value="64">Kumpoo KGS26 | S1 Racket Bags</option>
+                        <option value="65">Wilson Team 6 Black | Racket Bags</option>
+                        <option value="66">Wilson Team 3 Black & Red | Racket Bags</option>
+                        <option value="67">Victor BR1066 | DC Backpacks</option>
+                    </select>
+                </form>
+                <p class="leftPara" id="left1">LCD Lorem ipsum dolor sit amet. </p>
+                <p class="leftPara" id="left2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left3">TV Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left4"> ipsum dolor sit amet.</p>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12" style="margin-top: 100px;">
+                <form>
+                    <label>Select Second Product</label>
+                    <select class="form-control" id="dropdown2">
+                        <option value="">Select Product</option>
+                        <option value="1">Giant Bliss 27.5 | Mountain Bike Blue Variant</option>
+                        <option value="2">Giant Bliss 27.5 | Cycling Accessories</option>
+                        <option value="3">Deko All Cycling | Accessories 2.1</option>
+                        <option value="4">Giant Hoot Cycling Helmets All Variants</option>
+                        <option value="5">Giant ATX 27.5 | Black Variant</option>
+                        <option value="6">Giant ATX 27.5 | Blue Variant</option>
+                        <option value="7">Giant ATX 27.5 | Desert SAGE</option>
+                        <option value="8">Giant ATX | Racing Red</option>
+                        <option value="9">Giant Escape 3 | Moss Green</option>
+                        <option value="10">Giant Escape 3 | Charcoal Road Bike</option>
+                        <option value="11">Giant 2 | Carbon Road Bike</option>
+                        <option value="12">Giant Escape 2 Disc | Road Bike</option>
+                        <option value="13">Giant Holler Helmet | Yellow Variant</option>
+                        <option value="14">Giant Holler Helmet | Variant</option>
+                        <option value="15">Giant Mips Asia Helmet | Matte Black</option>
+                        <option value="16">Giant Cycling Helmet | Matte Steel</option>
+                        <option value="17">Giant Cycling Helmet | Matte White</option>
+                        <option value="18">Gross Cycling Helmet | Matte Phantom Green</option>
+                        <option value="19">Giant Path Helmet | Matte Panther Black</option>
+                        <option value="20">Giant Asian Helmet | Matte Asian Blue</option>
+                        <option value="21">Giant Exact 6 | Bike Computer</option>
+                        <option value="22">Giant Exact 9W | Cycling Computer</option>
+                        <option value="23">Giant Neos Ant | Cycling Computer</option>
+                        <option value="24">Giant Neos GPS | Cycling Computer</option>
+                        <option value="25">Deko Men Cycling Jersey | Black , Grey</option>
+                        <option value="26">Deko Men Cycling Jersey | Red , Black</option>
+                        <option value="27">Deko Men Cycling Shorts | Black , Red</option>
+                        <option value="28">Deko Men Cycling Shorts | Blakc , White</option>
+                        <option value="29">Deko Men Cycling Jersey | Black , Blue</option>
+                        <option value="30">Deko Men Cycling Jersey | Pink</option>
+                        <option value="31">Deko Leg Warmets - Dotted Black</option>
+                        <option value="32">Deko Leg Warmers - Green</option>
+                        <option value="33">Addidas Stark | Badminton Racket</option>
+                        <option value="34">Yonex Bg | Bidminton Bag</option>
+                        <option value="35">Kumpoo Red | 76 Shuttlecocks</option>
+                        <option value="36">Victor Bidminton String | Bg54</option>
+                        <option value="37">Adidas E Stark | Badminton Racket</option>
+                        <option value="38">Adidas E lite | Badminton Racket</option>
+                        <option value="39">Pro Kennex Power Pro | Badminton Racket</option>
+                        <option value="40">Pro Kennex Carbon Deluxe | Badminton Racket</option>
+                        <option value="41">Kumpoo Challenger 88 | Badminton Racket</option>
+                        <option value="42">Kumpoo E58LS | Badminton Racket</option>
+                        <option value="43">Victor Aura Speed 3000 | Badminton Racket</option>
+                        <option value="44">Victor Aura Speed 130CL | Badminton Racket</option>
+                        <option value="45">Ashway 450 Tournament | Shuttlecocks</option>
+                        <option value="46">Ashway International Feather | Shuttlecocks</option>
+                        <option value="47">Finex 2 Star Feather | Shuttlecocks</option>
+                        <option value="48">Finex 4 Star Feather | Shuttlecocks</option>
+                        <option value="49">Ghafoor Yellow Feather | Shuttlecocks</option>
+                        <option value="50">Wecan Gold Feather | Shuttlecocks</option>
+                        <option value="51">Kumpoo Red Feather | Shuttlecocks</option>
+                        <option value="52">RS DTL 81 Feather | Shuttlecocks</option>
+                        <option value="53">Victor Badminton String | VBS 68p</option>
+                        <option value="54">Victor Badminton String | VBS 69p</option>
+                        <option value="55">Yonex Bg 65 | Racket String</option>
+                        <option value="56">Yonex Bg 95 | Racket String</option>
+                        <option value="57">Yonex Bg 65 | Black Racket String</option>
+                        <option value="58">Yonex Bg 68 | Titanium Racket String</option>
+                        <option value="59">Yonex Bg AS | Sea Blue Racket String</option>
+                        <option value="60">Yonex Bg 66 | Badminton Racket String</option>
+                        <option value="61">Victor BR6213 | CS5 Racket Bags</option>
+                        <option value="62">Victor BR6212 | M6 Racket Bags</option>
+                        <option value="63">Victor BR67209 | OC6 Racket Bags</option>
+                        <option value="64">Kumpoo KGS26 | S1 Racket Bags</option>
+                        <option value="65">Wilson Team 6 Black | Racket Bags</option>
+                        <option value="66">Wilson Team 3 Black & Red | Racket Bags</option>
+                        <option value="67">Victor BR1066 | DC Backpacks</option>
+                        
+                        
+                    </select>
+                </form>
+                <p class="rightPara" id="right1">LCD Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right3">TV Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <h1 class="Content1">Compare  Products</h1>
+        <h1 class="Content2">Compare By Brands</h1>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12" style="margin-top: 100px;">
+                <form>
+                    <label>Select First Product</label>
+                    <select class="form-control" id="dropdown1">
+                        <option value="">Select Product</option>
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                        <option value="6"></option>
+                        <option value="7"></option>
+                        <option value="8"></option>
+                        <option value="9"></option>
+                        <option value="10"></option>
+                        <option value="11"></option>
+                        <option value="12"></option>
+                        <option value="13"></option>
+                        <option value="14"></option>
+                        <option value="15"></option>
+                        <option value="16"></option>
+                        <option value="17"></option>
+                        <option value="18"></option>
+                        <option value="19"></option>
+                        <option value="20"></option>
+                        <option value="21"></option>
+                        <option value="22"></option>
+                        <option value="23"></option>
+                        <option value="24"></option>
+                        <option value="25"></option>
+                        <option value="26"></option>
+                        <option value="27"></option>
+                        <option value="28"></option>
+                        <option value="29"></option>
+                        <option value="30"></option>
+                        <option value="31"></option>
+                        <option value="32"></option>
+                        <option value="33"></option>
+                        <option value="34"></option>
+                        <option value="35"></option>
+                        <option value="36"></option>
+                        <option value="37"></option>
+                        <option value="38"></option>
+                        <option value="39"></option>
+                        <option value="40"></option>
+                        <option value="41"></option>
+                        <option value="42"></option>
+                        <option value="43"></option>
+                        <option value="44"></option>
+                        <option value="45"></option>
+                        <option value="46"></option>
+                        <option value="47"></option>
+                        <option value="48"></option>
+                        <option value="49"></option>
+                        <option value="50"></option>
+                        <option value="51"></option>
+                        <option value="52"></option>
+                        <option value="53"></option>
+                        <option value="54"></option>
+                        <option value="55"></option>
+                        <option value="56"></option>
+                        <option value="57"></option>
+                        <option value="58"></option>
+                        <option value="59"></option>
+                        <option value="60"></option>
+                        <option value="61"></option>
+                        <option value="62"></option>
+                        <option value="63"></option>
+                        <option value="64"></option>
+                        <option value="65"></option>
+                        <option value="66"></option>
+                        <option value="67"></option>
+                    </select>
+                </form>
+                <p class="leftPara" id="left1">LCD Lorem ipsum dolor sit amet. </p>
+                <p class="leftPara" id="left2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left3">TV Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left4"> ipsum dolor sit amet.</p>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12" style="margin-top: 100px;">
+                <form>
+                    <label>Select Second Product</label>
+                    <select class="form-control" id="dropdown2">
+                        <option value="">Select Product</option>
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                        <option value="6"></option>
+                        <option value="7"></option>
+                        <option value="8"></option>
+                        <option value="9"></option>
+                        <option value="10"></option>
+                        <option value="11"></option>
+                        <option value="12"></option>
+                        <option value="13"></option>
+                        <option value="14"></option>
+                        <option value="15"></option>
+                        <option value="16"></option>
+                        <option value="17"></option>
+                        <option value="18"></option>
+                        <option value="19"></option>
+                        <option value="20"></option>
+                        <option value="21"></option>
+                        <option value="22"></option>
+                        <option value="23"></option>
+                        <option value="24"></option>
+                        <option value="25"></option>
+                        <option value="26"></option>
+                        <option value="27"></option>
+                        <option value="28"></option>
+                        <option value="29"></option>
+                        <option value="30"></option>
+                        <option value="31"></option>
+                        <option value="32"></option>
+                        <option value="33"></option>
+                        <option value="34"></option>
+                        <option value="35"></option>
+                        <option value="36"></option>
+                        <option value="37"></option>
+                        <option value="38"></option>
+                        <option value="39"></option>
+                        <option value="40"></option>
+                        <option value="41"></option>
+                        <option value="42"></option>
+                        <option value="43"></option>
+                        <option value="44"></option>
+                        <option value="45"></option>
+                        <option value="46"></option>
+                        <option value="47"></option>
+                        <option value="48"></option>
+                        <option value="49"></option>
+                        <option value="50"></option>
+                        <option value="51"></option>
+                        <option value="52"></option>
+                        <option value="53"></option>
+                        <option value="54"></option>
+                        <option value="55"></option>
+                        <option value="56"></option>
+                        <option value="57"></option>
+                        <option value="58"></option>
+                        <option value="59"></option>
+                        <option value="60"></option>
+                        <option value="61"></option>
+                        <option value="62"></option>
+                        <option value="63"></option>
+                        <option value="64"></option>
+                        <option value="65"></option>
+                        <option value="66"></option>
+                        <option value="67"></option>
+                    </select>
+                </form>
+                <p class="rightPara" id="right1">LCD Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right3">TV Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </div>
+     <!-- Footer Start -->
+<footer id="footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-lg-3 col-md-6 footer-contact">
+                    <h3>Our Shop</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.3029561847075!2d67.1494969743657!3d24.88764574417105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb339999415e0c3%3A0x36742eee0fd9c291!2sAptech%20Metro%20Star%20Gate!5e0!3m2!1sen!2s!4v1706124395022!5m2!1sen!2s" width="350" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <p>
+                        Karachi, Sindh
+                        Pakistan. <br>
+                    </p>
+                    <strong>Phone:</strong> +92 00000000000 <br>
+                    <strong>Email:</strong> wilsonsporting@gmail.com <br>    
+                </div> 
+                
+                <div class="col-lg-3 col-md-6 footer-links ">
+                    <h4>UseFull Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms Of Services</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+  
+  
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">All Sports Items</a></li>
+                        <li><a href="#">All Sports Wear</a></li>
+                        <li><a href="#">Exercise Equipments</a></li>
+                        <li><a href="#">Exercise Machines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Social Networks</h4>
+                    <p>For any query, Contact us through our socials.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></i></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></i></a> 
+                        <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="container py-4">
+        <div class="copyright">
+            &copy; copyright <strong><span>Wilson Sporting Goods</span></strong>. All Rights Reserved
+        </div>
+        <div class="credits">
+            Designed by <a href="#">Team Members.</a>
+        </div>
+  
+    </div>
+  </footer>
+  </body>
+  </html>
+  
+  <!-- Footer End -->
+</body>
+</html>
+
+<script>
+    $(document).ready(function () {
+        $("#dropdown1").change(function () {
+            var leftProduct = $(this).val();
+            $(".leftPara").hide();
+            $("#left" + leftProduct).show();
+            
+            // Disable corresponding option on the right side
+            $("#dropdown2 option[value='" + leftProduct + "']").prop('disabled', true);
+        });
+
+        $("#dropdown2").change(function (){
+            var rightProduct = $(this).val();
+            $(".rightPara").hide();
+            $("#right" + rightProduct).show();
+            
+            // Disable corresponding option on the left side
+            $("#dropdown1 option[value='" + rightProduct + "']").prop('disabled', true);
+        });
+    });
+    $(document).ready(function () {
+        $("#dropdown3").change(function () {
+            var leftProduct = $(this).val();
+            $(".leftPara").hide();
+            $("#left" + leftProduct).show();
+            
+            // Disable corresponding option on the right side
+            $("#dropdown4 option[value='" + leftProduct + "']").prop('disabled', true);
+        });
+
+        $("#dropdown4").change(function (){
+            var rightProduct = $(this).val();
+            $(".rightPara").hide();
+            $("#right" + rightProduct).show();
+            
+            // Disable corresponding option on the left side
+            $("#dropdown3 option[value='" + rightProduct + "']").prop('disabled', true);
+        });
+    });
+</script>

@@ -1,0 +1,32 @@
+*{
+  font-family: 'merriweather' ,serif;
+}
+.faq-page {
+    background-color:purple;
+    color: white;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    font-size: 15px;
+    position: relative;
+    font-family: 'merriweather' ,serif;
+  }
+  .faq-page:hover {
+    background-color: #564f6f;
+    font-family: 'merriweather' ,serif;
+  }
+  .faq-page-body {
+    padding: 0 18px;
+    background-color:#4c4950;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    font-family: 'merriweather' ,serif;
+  }
+  .btn1{
+    text-align: right;
+    position: relative;
+    float: right;
+    font-size: 20px;
+    font-family: 'merriweather' ,serif;
+  }

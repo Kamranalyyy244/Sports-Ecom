@@ -1,0 +1,42 @@
+ .flex{
+      margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+    gap: 50px;
+}
+.flex a{
+  color: #bf1d80;
+}
+.head{  
+    clip-path: polygon(51% 0, 100% 0, 100% 100%, 27% 100%, 22% 13%, 0 10%, 0 0);
+    background-color: #a78713; 
+    color: white;
+    font-size: 10px;
+    font-family: Gotham Book;
+    }
+    .heading {
+        text-align: center;
+    }
+    
+    @media (max-width: 768px) {
+        .head{  
+            text-align:center ;
+            clip-path: none;
+            background-color:#a78713;  
+            color: rgb (49, 45, 40);
+            font-size: 10px;
+            font-family: Gotham Book;
+            }
+    }
+#col{
+    color: rgb(110, 38, 4);
+    font-size: 20px;
+}
+contact-section .contact-data {
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}

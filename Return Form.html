@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Form</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'merriweather', serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
+            background-color: #f7f7f7;
+        }
+        .Heading {
+            font-size: 35px;
+            color: purple;
+            text-shadow: 4px 2px 6px #2d283e;
+            border-bottom: 4px solid black;
+        }
+        .h1{
+            font-size: 60px;
+            color: purple;
+            border-bottom: 3px solid black;
+            width: 70%;
+            text-align: center;
+            text-shadow: 4px 2px 6px #2d283e;
+        }
+        .steps {
+            display: flex;
+            justify-content: center; /* Center the steps horizontally */
+            align-items: center; /* Center the steps vertically */
+            /* margin-top: 10px; */
+            /* max-width: 800px; */
+            width: 100%;
+            overflow-x: auto; /* Enable horizontal scrolling if necessary */
+        }
+        .step {
+            text-align: center;
+            margin: 0 10px;
+            flex: 0 0 auto; /*Prevent the step from shrinking */
+        }
+        form {
+            text-align: center;
+            border: 2px solid #ccc;
+            padding: 20px;
+            border-radius: 8px;
+            width: 90%; /* Adjusted form width */
+            max-width: 400px;
+            margin-top: 30px;
+            background-color: #fff;
+            filter: drop-shadow(5px 5px 5px black);
+        }
+        input[type="text"] {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        input[type="submit"], input[type="button"] {
+            background-color: #2d283e;
+            color: white;
+            padding: 12px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 45%;
+            margin-right: 5px;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover, input[type="button"]:hover {
+            background-color:#4c4950;
+        }
+        .step-img {
+            height: 60px;
+            width: 60px;
+            margin-bottom: 15px;
+        }
+        .step h3 {
+            margin-top: 10px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+        @media only screen and (max-width: 768px) {
+            .step {
+                flex-basis: 100%;
+                margin-bottom: 20px; /* Adjusted margin bottom for smaller screens */
+            }
+        }
+        .form-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            /* margin-top: 50px; */
+        }
+        .form-container form {
+            width: auto;
+            max-width: none;
+        }
+        .icons{
+            font-size: 50px;
+            color: black;
+            filter: drop-shadow(10px 10px 10px #2d283e);
+        }
+        .icons:hover{
+            color: purple;
+        }
+    </style>
+</head>
+<body >
+    <h1 class="h1">Guest Return</h1>
+    <div class="steps">
+        <div class="step">
+            <img src="1..png" alt="1" class="step-img" style="margin-left: -200px;">
+            <h3 style="color: purple; font-size: 25px; margin-left: -200px;">Print Label</h3>
+            <!-- <img src="label.png" style="height: 80px; width: 80px;"> -->
+            <ion-icon class="icons" name="print" style="margin-left: -200px;"></ion-icon>        
+        </div>
+        <div class="step">
+            <img src="2..png" alt="2" class="step-img">
+            <h3 style="color: purple; font-size: 25px; padding-right: 25px;">Prepare Package</h3>
+            <!-- <img src="package.png" style="height: 80px; width: 80px;"> -->
+            <ion-icon class="icons" name="cube"></ion-icon>        
+        </div>
+        <div class="step">
+            <img src="3..png" alt="3" class="step-img">
+            <h3 style="color: purple; font-size: 25px;">Attach Return Label</h3>
+            <!-- <img src="attach.jpg" style="height: 80px; width: 80px;"> -->
+            <ion-icon class="icons" name="newspaper"></ion-icon>        
+        </div>
+        <div class="step">
+            <img src="4..png" alt="4" class="step-img" style="margin-right: -200px;" >
+            <h3 style="color: purple; font-size: 25px;margin-right: -200px;" >Ship It</h3>
+            <!-- <img src="Truck .png" style="height: 80px; width: 80px;"> -->
+            <ion-icon class="icons" name="airplane-sharp" style="margin-right: -200px;"></ion-icon>        
+        </div>
+    </div>
+    <div class="form-container">
+        <form>
+            <h2 class="Heading">DECLARE FORM</h2>
+            <label for="email" style="font-size: 23px; font-weight: bold; margin-right: 130px;">Email Address:</label><br>
+            <input type="text" id="email" name="email" placeholder="Enter your email address" required><br>
+            <label for="order" style="font-size: 23px; font-weight: bold; margin-right: 130px;">Order Number:</label><br>
+            <input type="text" id="order" name="order" placeholder="Enter your order number" required><br><br>
+            <input type="button" value="Cancel" onclick="window.history.back();">
+            <input type="submit" value="Submit">
+        </form>
+        <form>
+            <h2 class="Heading">TRACK A RETURN</h2>
+            <label for="email" style="font-size: 23px; font-weight: bold; margin-right: 130px;">Email Address:</label><br>
+            <input type="text" id="email" name="email" placeholder="Enter your email address" required><br>
+            <label for="order" style="font-size: 23px; font-weight: bold; margin-right: 130px;">Order Number:</label><br>
+            <input type="text" id="order" name="order" placeholder="Enter your order number" required><br><br>
+            <input type="button" value="Cancel" onclick="window.history.back();">
+            <input type="submit" id="submit" value="Submit">
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        let submit = document.getElementById("submit");
+        submit.addEventListener("click", () => {
+            Swal.fire({
+                position: "center",
+                icon: "success",
+                title: "Submitted",
+                showConfirmButton: false,
+                timer: 1500
+            });
+        });
+    </script>
+</body>
+</html>

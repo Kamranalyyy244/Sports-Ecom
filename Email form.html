@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Form</title>
+<style>
+            *{
+                font-family: 'merriweather' ,serif;
+              }
+            body {
+                background-color: #f4f4f4;
+                font-family: 'merriweather' ,serif;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                }
+            .heading{
+                font-family: 'merriweather' ,serif;
+                font-size: 40px;
+                color: purple;
+                padding-top: 50px;
+              }
+            .form-container {
+                width: 55%;
+                margin: 0 auto;
+                padding: 20px;
+                padding-bottom: 20px;
+                font-size: 15px;
+                border: 1px solid #ccc;
+                filter: drop-shadow(5px 5px 5px gray);
+                font-size: 20px;
+                padding-top: 10px;
+            }
+            input[type="text"], input[type="email"] {
+                width: 100%;
+                padding: 10px;
+                margin: 5px 0;
+                box-sizing: border-box;
+                font-size: 20px;
+            }
+            textarea {
+              width: 100%;
+              padding: 10px;
+              margin: 5px 0;
+              box-sizing: border-box;
+            }
+            .submit-btn, .cancel-btn {
+              background-color: #2d283e;
+              color: white;
+              padding: 10px 20px;
+              border: none;
+              cursor: pointer;
+              border-radius: 5px;
+              margin-top: 10px;
+              font-size: 20px;
+            }
+            input[type="submit-btn"]:hover {
+            background-color:#4c4950 !important;
+                  }
+            .submit-btn:hover{
+              background-color: #564f6f;
+            }
+            .cancel-btn {
+            background:#4c4950 !important;
+            margin-right: 10px;
+            }
+            .cancel-btn:hover {
+            background-color:#564f6f !important;
+        }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+  <form action="#" method="post">
+    <h2 class="heading">Contact Us By Chat</h2>
+    <p style="font-size: 20px;">To check an order status please enter your email address and the order number found in your confirmation email.
+    </p>
+    <label>Full Name:</label>
+    <input type="text" name="name" placeholder="Full Name" required><br>
+    <label>Email Address:</label>
+    <input type="email" name="email" placeholder="Email Address" required><br>
+    <label>Order Number:</label>
+    <input type="text" name="order_number" placeholder="Order Number" required><br>
+    <label>Message:</label>
+    <textarea name="message" rows="4" placeholder="Message"></textarea><br>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" >
+
+    <label for="file">Choose File:</label>
+    <input type="file" id="file" name="file">
+    <br>
+
+    <br>
+    <label for="zip">Zip Code:</label>
+    <input type="text" id="zip" name="zip">
+    <button type="button" class="cancel-btn" onclick="cancel()">Cancel</button>
+    <button type="submit" id="submit" class="submit-btn">Submit</button>
+  </form>
+  <p>Can't find your order number? <button style="border: 3px purple solid; color:#4c4950; font-weight: bold;">Login</button></p>
+  
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script>
+    function cancel() {
+        // Redirecting back to previous page
+        window.history.back();
+    }
+    let submit = document.getElementById("submit");
+    submit.addEventListener("click", () => {
+        Swal.fire({
+            position: "center",
+            icon: "success",
+            title: "Submitted",
+            showConfirmButton: false,
+            timer: 1500
+        });
+
+    })   
+</script>
+
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson Sporting Goods</title>
+    <link rel="website icon" type="jpg" href="images/logo.png">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="stylee.css">
+
+    <!-- Bootstrap 5 Link -->
+    <!-- Latest compiled and minified CSS -->
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap 5 Link -->
+    
+    <!-- Google fonts Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato&family=Merriweather&family=Roboto:wght@500&display=swap" rel="stylesheet">
+    <!-- Google fonts Link -->
+
+    <!-- icons link -->
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <!-- icons link -->    
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+    <div class="container-fluid ">
+       <div class="imglogo"><img src="images/logo.png" alt="" width="150px"></span></div>
+       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+         <span><img src="" alt="" width="30px"></span>
+       </button>
+       <div class="collapse navbar-collapse" id="navbarSupportedContent">
+         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+           <li class="nav-item">
+             <a class="nav-link " aria-current="page" href="home.html">Home</a>
+           </li>
+           <li class="nav-item">
+             <a class="nav-link" href="#product-cards">Product</a>
+           </li>
+           <li class="nav-item dropdown">
+             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+               Category
+             </a>
+               <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                 <li><a class="dropdown-item" href="cricket/cricket.html">Cricket</a></li>
+                 <li><a class="dropdown-item" href="#">Tennis</a></li>
+                 <li><a class="dropdown-item" href="#">Basket Ball</a></li>
+                 <li><a class="dropdown-item" href="#">FootBall</a></li>
+                 <li><a class="dropdown-item" href="#">Snooker</a></li>
+                 <li><a class="dropdown-item" href="#">Cycling</a></li>
+               </ul>
+               </li>
+               
+               <li class="nav-item">
+                 <a class="nav-link" href="compare.html">Compare</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link" href="about.html">About</a>
+               </li>
+               <li class="nav-item">
+                 <a class="nav-link" href="contact.html">Contact</a>
+               </li>
+               <li class="nav-item">
+                <a class="nav-link" href="login.html"><ion-icon name="person"></ion-icon> Login/Signup</a>
+              </li>
+           </ul>
+           <form class="d-flex" id="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="shadow__btn" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+      
+    </nav>
+    <!-- NAVBAR -->
+    <!-- HOME CONTENT -->
+ <div id="slider" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#slider" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#slider" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#slider" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/carousel1.jpg" alt="" class="d-block" id="main-img">
+        <div class="carousel-caption">
+          <h2 class="carousel1"> <span>Tour-Level </span> <br>Performance And Style.</h2>
+          <p class="carouselp1">Premium Sporting Equipments Crafted  With A Legacy </p>
+            <p class="p1">Of More Than Two Decades.</p>
+          <div class="btn">
+            <button class="btn btn-default1"> Shop By Sports</button> 
+            <button class=" btn btn-default2">Shop By Brands</button>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/carousel2.jpg" alt="" class="d-block" style="width: 100%; height: 400px; opacity: 0.6; border-radius: 10px;" >
+        <div class="carousel-caption">
+          <h2 id="carouselh2">The LifeStyle</h2>
+          <p class="para2">That Keeps You  <br><span>Energized.</span></p> 
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/carousel3.jpg" alt="" class="d-block" style="width: 100%; height: 400px; opacity: 0.6; border-radius: 10px; filter: drop-shadow(30px 10px 20px black);">
+        <div class="carousel-caption">
+          <h2 class="carousel3">Be STRONG</h2>
+          <p class="para3">Be The <span> CHAMPION!</span></p> 
+        </div>
+      </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-slide="prev" data-bs-target="#slider">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-slide="prev" data-bs-target="#slider">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+<!-- HOME CONTENT -->
+<!-- PRODUCTS CARDS -->
+<div class="container" id="product-cards">
+    <h1 class="text-center">SHOP BY SPORTS</h1>
+    <div class="row" style="margin-top: 30px;">
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/cricket.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Cricket</h3>
+          <p class="text-center">Shop the best quality of Cricket Equipments and complete kit.</p>
+          <center><button class="btn-product"><a href="Cricket/cricket.html">View Products</button></a></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/tennis.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Tennis</h3>
+          <p class="text-center">Shop the best quality of Tennis Equipments.</p>
+          <center><button class="btn-product">View Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/basketball.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Basket Ball</h3>
+          <p class="text-center">Shop the best quality of Basket Ball Equipments.</p>
+          <center><button class="btn-product">View Products</button></center>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+  
+  <div class="container" id="product-cards">
+    <div class="row" style="margin-top: 30px;">
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/football.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Foot Ball</h3>
+          <p class="text-center">Shop the best quality of Foot Ball Equipments.</p>
+          <center><button class="btn-product">View Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/snooker.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Snooker</h3>
+          <p class="text-center">Shop the best quality of Snooker Equipments.</p>
+          <center><button class="btn-product">View Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/cycle.jpg" alt="">
+        <div class="card-body">
+          <h3 class="text-center">Cycling</h3>
+          <p class="text-center">Shop the best quality of Cycle and Cyling Equipments.</p>
+          <center><button class="btn-product">View Products</button></center>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+  <!-- PRODUCTS CARDS -->
+  <!-- OTHER CARDS -->
+  <div class="container" id="other-cards">
+    <div class="row" style="margin-top: 30px;">
+      <div class="col-md-6 py-3 py-md-0">
+        <div class="myCard">
+          <div class="innerCard">
+            <div class="frontSide">
+              <div class="card">
+                <img src="images/offer1.jpg" alt="">
+                <div class="card-img-overlay">
+                  <h3>Best Collection</h3>
+                  <h5>Of Sports Items</h5>
+                  <p>UpTo 60% Off.</p>
+                </div>
+              </div>
+            </div>
+            <div class="backSide">
+                <img src="images/offer3.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 py-3 py-md-0">
+        <div class="myCard">
+          <div class="innerCard">
+            <div class="frontSide">
+              <div class="card">
+                <img src="images/offer2.jpg" alt="">
+                <div class="card-img-overlay">
+                  <h3>Best Collection</h3>
+                  <h5>Of Sports Items</h5>
+                  <p>UpTo 60% Off.</p>
+                </div>
+              </div>
+            </div>
+            <div class="backSide">
+                <img src="images/offer4.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>  
+    </div>
+  </div>
+  <!-- OTHER CARDS -->
+<!-- BANNER -->
+<section class="banner">
+    <div class="content">
+        <h1><span>Run Like You </span>
+        <br>
+        <span id="span3">ACHIEVE</span> Something.
+        </h1>
+        <p>Enhance your movement on the tennis court with Wilson's Men's Footwear collection. <br> 
+            There's a shoe for every game style, and the technologies in each <br>
+            integrate comfort, durability, and mobility with each step.
+        </p>
+        <div class="btn4"><button><a href="#brands-cards">View All Brands</button></a></div>
+    </div>
+    <div class="img">
+        <img src="images/banner.jpg" alt="" >
+    </div>
+    </section>
+  <!-- BANNER -->
+<!-- BRANDS CARDS -->
+<div class="container" id="brands-cards">
+    <h1 class="text-center">SHOP BY BRANDS</h1>
+    <div class="row" style="margin-top: 30px;">
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/nike.jpg" alt="" height="375px">
+        <div class="card-body">
+          <h3 class="text-center">Nike</h3>
+          <p class="text-center">Buy Nike men shoes and footwear online in Pakistan. Select from wide range of Nike Men Shoes at best prices.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/adidas.jpg" alt="" height="375px">
+        <div class="card-body">
+          <h3 class="text-center">Adidas</h3>
+          <p class="text-center">Shop Adidas shoes for men online in Pakistan. Select from wide range of Adidas men Shoes at best prices.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/jordan.jpg" alt="" height="375px">
+        <div class="card-body">
+          <h3 class="text-center">Jordan</h3>
+          <p class="text-center">Buy your favorite Jordan model From the Jordan 1 to the Jordan 13 through to the Jordan 4 and the Air Jordan 12.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+  
+  <div class="container" id="brands-cards">
+    <div class="row" style="margin-top: 30px;" height="350px">
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/reebok.jpg" alt="" height="350px">
+        <div class="card-body">
+          <h3 class="text-center">Reebok</h3>
+          <p class="text-center">Buy from the leading sportswear brand Reebok is providing prime products of shoes.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/puma.jpg" alt="" height="350px">
+        <div class="card-body">
+          <h3 class="text-center">Puma</h3>
+          <p class="text-center">Buy online Puma men's and women's shoes accessories wide range of Puma shoes.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+  
+    <div class="col-md-4 py-3 py-md-0">
+      <div class="card">
+        <img src="images/fila.jpg" alt="" height="350px">
+        <div class="card-body">
+          <h3 class="text-center">Fila</h3>
+          <p class="text-center">Shop Official fila swear, sneakes, New arrival limited edition.</p>
+          <center><button class="btn-product">View All Products</button></center>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- PRODUCTS CARDS -->    
+<!-- OFFER -->
+  <div class="container-fluid" id="offer">
+    <div class="row">
+        <div class="col-md-3 py-3 py-md-0">
+            <a><ion-icon name="gift"></ion-icon></a>
+            <h3>GIFT CARDS</h3>
+            <p>Ask us about our gift cards. <br>
+            The perfect gift for the sports fan
+            in your life.
+            </p>
+        </div>
+        <div class="col-md-3 py-3 py-md-0">
+            <a><ion-icon name="shield"></ion-icon></a>
+            <h3>100% SECURE PAYMENT</h3>
+            <p>We ensure guaranteed secure payments.</p>
+        </div>
+        <div class="col-md-3 py-3 py-md-0">
+            <a><ion-icon name="car"></ion-icon></a>
+            <h3>FREE SHIPPING</h3>
+            <p>Free shipping on all order above Rs: 5000.</p>
+        </div>
+        <div class="col-md-3 py-3 py-md-0">
+            <a><ion-icon name="man"></ion-icon></a>
+            <h3>24/7 SUPPORT</h3>
+            <p>Unlimited help desk.</p>
+        </div>
+    </div>
+  </div>
+<!-- OFFER -->
+<!-- news letter -->
+<div class="subscribe">
+    <p>SUBSCRIBE</p>
+    <input placeholder="Your email" class="subscribe-input" name="email" type="email">
+    <br>
+    <div class="submit-btn">SUBMIT</div>
+  </div>
+<!-- news letter -->
+<!-- footer -->
+<footer id="footer">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-lg-3 col-md-6 footer-contact">
+                    <h3>Our Shop</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.3029561847075!2d67.1494969743657!3d24.88764574417105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb339999415e0c3%3A0x36742eee0fd9c291!2sAptech%20Metro%20Star%20Gate!5e0!3m2!1sen!2s!4v1706124395022!5m2!1sen!2s" width="350" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <p>
+                        Karachi, Sindh
+                        Pakistan. <br>
+                    </p>
+                    <strong>Phone:</strong> +92 00000000000 <br>
+                    <strong>Email:</strong> wilsonsporting@gmail.com <br>    
+                </div> 
+                
+                <div class="col-lg-3 col-md-6 footer-links ">
+                    <h4>UseFull Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Terms Of Services</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">All Sports Items</a></li>
+                        <li><a href="#">All Sports Wear</a></li>
+                        <li><a href="#">Exercise Equipments</a></li>
+                        <li><a href="#">Exercise Machines</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <h4>Our Social Networks</h4>
+                    <p>For any query, Contact us through our socials.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></i></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></i></a> 
+                        <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="container py-4">
+        <div class="copyright">
+            &copy; copyright <strong><span>Wilson Sporting Goods</span></strong>. All Rights Reserved
+        </div>
+        <div class="credits">
+            Designed by <a href="#">Team Members.</a>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
+
+<!-- footer -->
+
+
+
+
+</body>
+</html>

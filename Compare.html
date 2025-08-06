@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+    <div class="container mt-5">
+        <h1>Comparison Page</h1>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12">
+                <form>
+                    <label>Select First Product</label>
+                    <select class="form-control" id="dropdown1">
+                        <option value="">Select Product</option>
+                        <option value="1">LCD</option>
+                        <option value="2">Mobile</option>
+                        <option value="3">TV</option>
+                    </select>
+                </form>
+                <p class="leftPara" id="left1">LCD Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="leftPara" id="left3">TV Lorem ipsum dolor sit amet.</p>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12">
+                <form>
+                    <label>Select Second Product</label>
+                    <select class="form-control" id="dropdown2">
+                        <option value="">Select Product</option>
+                        <option value="1">LCD</option>
+                        <option value="2">Mobile</option>
+                        <option value="3">TV</option>
+                    </select>
+                </form>
+                <p class="rightPara" id="right1">LCD Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right2">Mobile Lorem ipsum dolor sit amet.</p>
+                <p class="rightPara" id="right3">TV Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+<script>
+    $(document).ready(function () {
+        $("#dropdown1").change(function () {
+            var leftProduct = $(this).val();
+            $(".leftPara").hide();
+            $("#left" + leftProduct).show();
+            
+            // Disable corresponding option on the right side
+            $("#dropdown2 option[value='" + leftProduct + "']").prop('disabled', true);
+        });
+
+        $("#dropdown2").change(function (){
+            var rightProduct = $(this).val();
+            $(".rightPara").hide();
+            $("#right" + rightProduct).show();
+            
+            // Disable corresponding option on the left side
+            $("#dropdown1 option[value='" + rightProduct + "']").prop('disabled', true);
+        });
+    });
+</script>

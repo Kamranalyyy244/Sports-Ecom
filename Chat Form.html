@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson Chat Form</title>
+<style>
+    *{
+        font-family: 'merriweather' ,serif;
+    }
+    body {
+        font-family: 'merriweather' ,serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .form-container {
+        position: relative; /* to position the Cancel button */
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        width: 500px;
+        height: 400px;
+        font-size: 25px;
+        filter: drop-shadow(10px 10px 10px black);
+        
+    }
+    .form-container input[type="text"], .form-container input[type="email"] {
+        width: calc(100% - 20px);
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-size: 20px;
+        
+    }
+    .form-container input[type="submit"] {
+        background-color: #2d283e;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        width: 80%;
+        justify-content: center;
+        margin-left: 37px;
+    }
+    .form-container input[type="submit"]:hover {
+        background-color:#4c4950;
+    }
+    .cancel-button {
+        position: absolute;
+        top: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color:#4c4950 !important;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 8px 12px;
+        cursor: pointer;
+        margin-left: 170px;
+        margin-top: 30px;
+        font-size: 25px;
+        width: 140px;
+    }
+    .cancel-button:hover {
+            background-color:#564f6f !important;
+        }
+    .form-title {
+        color: purple;
+        font-family: 'merriweather' ,serif;
+
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+</style>
+</head>
+<body>
+<div class="form-container">
+    <form id="wilsonChatForm">
+        <h1 class="form-title">Wilson Chat Form</h1>
+        <button type="button" onclick="cancel()" class="cancel-button">Cancel</button>
+        <label>First Name:</label>
+        <input type="text" name="firstName" placeholder="First Name" required><br>
+        <label>Last Name:</label>
+        <input type="text" name="lastName" placeholder="Last Name" required><br>
+        <label>Email Address:</label>
+        <input type="email" name="email" placeholder="Email" required><br>
+        <input type="submit" id="submit" value="Connect Me">
+    </form>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+    function cancel() {
+        // Redirecting back to previous page
+        window.history.back();
+    }
+    let submit = document.getElementById("submit");
+    submit.addEventListener("click", () => {
+        Swal.fire({
+            position: "center",
+            icon: "success",
+            title: "Submitted",
+            showConfirmButton: false,
+            timer: 1500
+        });
+
+    })   
+</script>
+
+</body>
+</html>

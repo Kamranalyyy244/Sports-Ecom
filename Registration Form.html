@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+         *{
+        font-family: 'merriweather' ,serif;
+    }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            width: 400px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1 style="text-align: center;">Registration Form</h1>
+        <label>First Name</label>
+        <input type="text" placeholder="Enter First Name"><br><br>
+        <label>Last Name</label>
+        <input type="text" placeholder="Enter Last Name"><br><br>
+        <label>Age</label>
+        <input type="number" placeholder="Enter Age"><br><br>
+        <label>Email</label>
+        <input type="email" placeholder="Enter Email"><br><br>
+        <label>Password</label>
+        <input type="password" placeholder="Enter Password"><br><br>
+        <label>Date Of Birth</label>
+        <input type="date"><br><br>
+        <label>Favourite Color</label>
+        <input type="color"><br><br>
+        <label>Address</label>
+        <textarea rows="10" cols="20"></textarea><br><br>
+        <label>Gender</label>
+        <input type="radio" value="Male" name="gender">
+        <label>Male</label>
+        <input type="radio" value="Female" name="gender">
+        <label>Female</label><br><br>
+        <label>Course</label>
+        <input type="checkbox" name="Course">
+        <label>English</label>
+        <input type="checkbox" name="Course">
+        <label>Urdu</label>
+        <input type="checkbox" name="Course">
+        <label>Islamiat</label>
+        <input type="checkbox" name="Course">
+        <label>Maths</label><br><br>
+        <label>City</label>
+        <select>
+            <option>Select City</option>
+            <option>Karachi</option>
+            <option>Hunza</option>
+            <option>Peshawar</option>
+            <option>Murree</option>
+            <option>Skardu</option>
+            <option>Quetta</option>
+            <option>Multan</option>
+        </select>
+        <br><br>
+        <label>Image</label>
+        <input type="file"><br><br>
+        <input type="button" value="Sign Up">
+    </form>
+</body>
+</html>
